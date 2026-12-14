@@ -43,21 +43,21 @@ Building local-first AI agents, code-driven video tools, and practical engineeri
 
 ### 2. [anything2video v9 · 用代码做动画](https://github.com/solplum/anything2video)
 
-> 我把分镜、角色动作和声音写进同一条时间轴。AI Agent 可以从一句话、网页、PDF 或代码仓库出发，用 Remotion 制作科普动画、产品短片和故事漫剧。
+> 我把分镜、角色动作和声音写进同一条时间轴。[AI Agent](https://github.com/solplum/anything2video/blob/main/SKILL.md) 可以从一句话、网页、PDF 或代码仓库出发，用 Remotion 制作科普动画、产品短片和故事漫剧。
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/particle-echo.mp4"><img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/particle-echo.webp" width="74%" alt="《深渊眨了一下眼》横屏动画。鲸鸣照亮海底石笋，黑暗中睁开一只巨眼。"></a>
-  <a href="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/borrowed-moon.mp4"><img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/borrowed-moon.webp" width="23.4%" alt="《借月》竖屏动画。水母收拢伞盖，把一轮月亮吸进身体。"></a>
+  <a href="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/particle-echo.mp4" title="下载横屏有声 MP4 · 14 秒"><img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/particle-echo.webp" width="74%" alt="《深渊眨了一下眼》横屏动画。鲸鸣照亮海底石笋，黑暗中睁开一只巨眼。"></a>
+  <a href="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/borrowed-moon.mp4" title="下载竖屏有声 MP4 · 20 秒"><img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/borrowed-moon.webp" width="23.4%" alt="《借月》竖屏动画。水母收拢伞盖，把一轮月亮吸进身体。"></a>
 </p>
 <p align="center">
-  <a href="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/particle-echo.mp4" title="横屏 · 14 秒">《深渊眨了一下眼》</a>·<a href="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/borrowed-moon.mp4" title="竖屏 · 20 秒">《借月》</a>· 有声&nbsp;MP4
+  下载有声版 · <a href="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/particle-echo.mp4" title="横屏 MP4 · 14 秒">《深渊眨了一下眼》</a>·<a href="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/borrowed-moon.mp4" title="竖屏 MP4 · 20 秒">《借月》</a>
 </p>
 
 两部无旁白短片共用[粒子显影](https://github.com/solplum/anything2video/blob/main/styles/particle-echo/STYLE.md)组件。14 秒的《深渊眨了一下眼》里，鲸鸣照亮了海底的石笋。20 秒的《借月》里，水母一收伞，月亮就开始融化。
 
 **8 个视觉世界，23 种风格。** 每种风格都配有一部带声音的示范片，在 Remotion Studio 里可以直接播放和逐帧查看，无需 API Key。制作自己的视频时，可以先审分镜，修改后只重渲受影响的段落。
 
-[本地试看](https://github.com/solplum/anything2video#开始体验) · [浏览全部风格](https://github.com/solplum/anything2video#8-个视觉世界--23-种风格) · [复现鲸片](https://github.com/solplum/anything2video/blob/main/styles/particle-echo/DEMO.md) · [产品快剪](https://github.com/solplum/anything2video/blob/main/styles/prism-sizzle/DEMO.md) · [Agent 用法](https://github.com/solplum/anything2video/blob/main/SKILL.md)
+[本地试看](https://github.com/solplum/anything2video#开始体验) · [风格目录](https://github.com/solplum/anything2video#8-个视觉世界--23-种风格) · [复现鲸片](https://github.com/solplum/anything2video/blob/main/styles/particle-echo/DEMO.md) · [产品快剪](https://github.com/solplum/anything2video/blob/main/styles/prism-sizzle/DEMO.md)
 
 <details>
 <summary>再看六种画风与对应源码</summary>
