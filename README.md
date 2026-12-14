@@ -41,9 +41,26 @@ Building local-first AI agents, code-driven video tools, and practical engineeri
 
 ---
 
-### 2. [anything2video v9 · 用代码把主题与故事做成定制动画和漫剧视频](https://github.com/solplum/anything2video)
+### 2. [anything2video v9 · 用代码做动画](https://github.com/solplum/anything2video)
 
-> 升级为「科普解释 + 故事/小说漫剧双引擎」：给它一个主题、小说梗概、网页、PDF 或代码仓库，可指定风格或由 `a2v cast` 自动选角，AI Agent 会查资料写稿并用 Remotion 编写专属画面代码，导出带旁白、拟音、配乐和字幕的 30 fps MP4 视频。
+> 我把分镜、角色动作和声音写进同一条时间轴。AI Agent 可以从一句话、网页、PDF 或代码仓库出发，用 Remotion 制作科普动画、产品短片和故事漫剧。
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/particle-echo.mp4"><img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/particle-echo.webp" width="74%" alt="《深渊眨了一下眼》横屏动画。鲸鸣照亮海底石笋，黑暗中睁开一只巨眼。"></a>
+  <a href="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/borrowed-moon.mp4"><img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/borrowed-moon.webp" width="23.4%" alt="《借月》竖屏动画。水母收拢伞盖，把一轮月亮吸进身体。"></a>
+</p>
+<p align="center">
+  <a href="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/particle-echo.mp4" title="横屏 · 14 秒">《深渊眨了一下眼》</a>·<a href="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/borrowed-moon.mp4" title="竖屏 · 20 秒">《借月》</a>· 有声&nbsp;MP4
+</p>
+
+两部无旁白短片共用[粒子显影](https://github.com/solplum/anything2video/blob/main/styles/particle-echo/STYLE.md)组件。14 秒的《深渊眨了一下眼》里，鲸鸣照亮了海底的石笋。20 秒的《借月》里，水母一收伞，月亮就开始融化。
+
+**8 个视觉世界，23 种风格。** 每种风格都配有一部带声音的示范片，在 Remotion Studio 里可以直接播放和逐帧查看，无需 API Key。制作自己的视频时，可以先审分镜，修改后只重渲受影响的段落。
+
+[本地试看](https://github.com/solplum/anything2video#开始体验) · [浏览全部风格](https://github.com/solplum/anything2video#8-个视觉世界--23-种风格) · [复现鲸片](https://github.com/solplum/anything2video/blob/main/styles/particle-echo/DEMO.md) · [产品快剪](https://github.com/solplum/anything2video/blob/main/styles/prism-sizzle/DEMO.md) · [Agent 用法](https://github.com/solplum/anything2video/blob/main/SKILL.md)
+
+<details>
+<summary>再看六种画风与对应源码</summary>
 
 <div align="center">
   <table>
@@ -88,15 +105,9 @@ Building local-first AI agents, code-driven video tools, and practical engineeri
       </td>
     </tr>
   </table>
-  <p><em>8 个视觉世界共 21 种风格（覆盖科普拆解、全屏策展叙事与故事漫剧双引擎），全部随库附带音频，免 API Key 即可在 Remotion Studio 播放和拖动预览。</em></p>
 </div>
 
-从输入素材到成片导出，anything2video 提供完整的本地制作流程。
-
-- **双引擎题材自动选角 + 声明式呈现/声音契约。** 支持科普原理解析、技术文档导读与人物传记、硬科幻、现实成长、系统流网文漫剧；通过声明式 `StyleContract` 按风格媒介特性声明全屏无底部字幕带（`subtitleMode: 'none'`）、无旁白视觉叙事（`visual-only`）与跨画框门户变装（`PortalWindow`）。省略 `--style` 时由 `a2v cast` 自动匹配最佳画风，输出 16:9 横屏或 9:16 竖屏成片。
-- **共享叙事底座 + 旗舰策展展廊，字清图准。** 内置时空编年章、实时成长/对抗数值 HUD、剧情简报条、故事运动学/多机位语法与分幕调色板；新增第 21 种旗舰风格 `epoch-gallery`（策展展廊：连续展墙长卷、过框实时变装与位置触发互动）、独立三维手工立体书 `popup-book`，以及 `pixel-rpg` 人生模拟器与 `guofeng`/`archival-parallax` 2.5D 混合模式。
-- **9 项出片前自动验收，局部改词不用重渲整片。** 导出后自动检查音画同步、响度不爆音、黑屏静音、死帧与静态停顿（Gate 9）、屏幕字号与可读时长、字幕防遮挡及帧一致性。支持先审分镜，后期改词可增量重渲改动段落。
-- **免 API Key 试看，免费配音与按节拍分时代配乐上手。** 安装模板依赖后运行 `npm --prefix template run studio` 即可免 API Key 试看全部 21 部示范片；出片支持免费 Edge TTS、`--tts none` 全屏无旁白/静默成片、`beat-segments` 分时代配乐交叉淡化（含同动机程序化多时代合成）与 `--music <segments.json>` 分段混音，详见 [Skill 入口](https://github.com/solplum/anything2video/blob/main/SKILL.md)、[Agent 指令](https://github.com/solplum/anything2video/blob/main/AGENTS.md) 与 `node scripts/a2v.mjs schema`。
+</details>
 
 ---
 
