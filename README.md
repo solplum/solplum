@@ -46,11 +46,12 @@ Building local-first AI agents, code-driven video tools, and practical engineeri
 > 我把分镜、角色动作和声音写进同一条时间轴。[AI Agent](https://github.com/solplum/anything2video/blob/main/SKILL.md) 可以从一句话、网页、PDF 或代码仓库出发，用 Remotion 制作科普动画、产品短片和故事漫剧。
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/particle-echo.mp4" title="下载横屏有声 MP4 · 14 秒"><img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/particle-echo.webp" width="74%" alt="《深渊眨了一下眼》横屏动画。鲸鸣照亮海底石笋，黑暗中睁开一只巨眼。"></a>
-  <a href="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/borrowed-moon.mp4" title="下载竖屏有声 MP4 · 20 秒"><img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/borrowed-moon.webp" width="23.4%" alt="《借月》竖屏动画。水母收拢伞盖，把一轮月亮吸进身体。"></a>
+  <a href="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/particle-echo.mp4" title="下载 720p 有声预览 · 横屏 14 秒"><img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/particle-echo.webp" width="74%" alt="《深渊眨了一下眼》横屏动画。鲸鸣照亮海底石笋，黑暗中睁开一只巨眼。"></a>
+  <a href="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/borrowed-moon.mp4" title="下载 720p 有声预览 · 竖屏 20 秒"><img src="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/borrowed-moon.webp" width="23.4%" alt="《借月》竖屏动画。水母收拢伞盖，把一轮月亮吸进身体。"></a>
 </p>
 <p align="center">
-  下载有声版 · <a href="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/particle-echo.mp4" title="横屏 MP4 · 14 秒">《深渊眨了一下眼》</a>·<a href="https://raw.githubusercontent.com/solplum/anything2video/main/samples/previews/borrowed-moon.mp4" title="竖屏 MP4 · 20 秒">《借月》</a>
+  <a href="https://github.com/solplum/anything2video/releases/tag/films-particle-echo" title="查看四份原片和 SHA-256 校验清单">1080p 原片</a> · <a href="https://github.com/solplum/anything2video/releases/download/films-particle-echo/particle-echo.mp4" title="下载引擎版横屏原片 · 14 秒 · 1920 × 1080">深渊眨了一下眼</a> · <a href="https://github.com/solplum/anything2video/releases/download/films-particle-echo/borrowed-moon.mp4" title="下载引擎版竖屏原片 · 20 秒 · 1080 × 1920">借月</a><br>
+  深渊眨了一下眼 C++ 版 · <a href="https://github.com/solplum/anything2video/releases/download/films-particle-echo/abyss-4k.mp4" title="下载独立渲染版 · 3840 × 2160">4K</a> · <a href="https://github.com/solplum/anything2video/releases/download/films-particle-echo/abyss.mp4" title="下载独立渲染版 · 1920 × 1080">1080p</a>
 </p>
 
 两部无旁白短片共用[粒子显影](https://github.com/solplum/anything2video/blob/main/styles/particle-echo/STYLE.md)组件。14 秒的《深渊眨了一下眼》里，鲸鸣照亮了海底的石笋。20 秒的《借月》里，水母一收伞，月亮就开始融化。
