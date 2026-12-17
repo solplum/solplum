@@ -44,13 +44,13 @@
 
 ---
 
-### 3. [lzl-canvas · Luminous Woven Impasto Studio](https://github.com/solplum/lzl-canvas)
+### 3. [lzl-canvas · Cross-Host Physical-Medium Art Studio](https://github.com/solplum/lzl-canvas)
 
-> Expressive impasto oil, sculpted palette knife, radiant gouache, and textured pastel artwork grounded in believable light—without falling back on *Starry Night* swirl clichés.
+> 10 physical-medium & craft style packs (woven impasto, East Asian ink & mineral gold leaf, transparent watercolor, relief printmaking, analog darkroom, tactile diorama, stained glass & lacquer) auto-routed by subject and mood, backed by a 20-image 2K gallery.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/solplum/lzl-canvas/main/assets/examples/fjord-twilight-impasto.jpg" width="48%" alt="Nordic Fjord Impasto" />
-  <img src="https://raw.githubusercontent.com/solplum/lzl-canvas/main/assets/examples/canvas-rainy-harbor-knife.jpg" width="48%" alt="Rainy Harbor Palette Knife" />
+  <img src="https://raw.githubusercontent.com/solplum/lzl-canvas/main/assets/examples/fjord-twilight-impasto.jpg" width="48%" alt="Blazing Twilight Fjord Impasto" />
+  <img src="https://raw.githubusercontent.com/solplum/lzl-canvas/main/assets/examples/mineral-cliff-pavilion.jpg" width="48%" alt="Eclipse Cliffside Observatory Mineral Gold Leaf" />
 </p>
 
 ---
