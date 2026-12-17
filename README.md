@@ -44,13 +44,13 @@
 
 ---
 
-### 3. [lzl-canvas · 织光表现主义画室](https://github.com/solplum/lzl-canvas)
+### 3. [lzl-canvas · 跨宿主物理媒介艺术画室](https://github.com/solplum/lzl-canvas)
 
-> 让 AI 画出像经典油画一样令人屏息、笔触丰盈的作品，覆盖厚涂油画、刮刀、厚水粉与肌理粉彩，却不套用蓝黄漩涡滤镜。
+> 10 大物理媒介与工艺风格包（厚涂油画、东方水墨岩彩、透明水彩、木刻版画、胶片暗房、微缩手作、漆器彩绘玻璃等），按题材情绪自动路由，附 20 张 2K 实测画廊。
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/solplum/lzl-canvas/main/assets/examples/fjord-twilight-impasto.jpg" width="48%" alt="北欧峡湾厚涂油画" />
-  <img src="https://raw.githubusercontent.com/solplum/lzl-canvas/main/assets/examples/canvas-rainy-harbor-knife.jpg" width="48%" alt="雨夜老港刮刀油画" />
+  <img src="https://raw.githubusercontent.com/solplum/lzl-canvas/main/assets/examples/fjord-twilight-impasto.jpg" width="48%" alt="烈焰落日峡湾厚涂油画" />
+  <img src="https://raw.githubusercontent.com/solplum/lzl-canvas/main/assets/examples/mineral-cliff-pavilion.jpg" width="48%" alt="日蚀黎明悬崖观星台青绿岩彩金箔" />
 </p>
 
 ---
